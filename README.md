@@ -47,4 +47,4 @@ Open `firmware/main/main.ino` in the Arduino IDE, install the QTRSensors library
 
 ## Team
 
-Trần Đình Anh Tuấn, [Nguyễn Minh Quân](https://github.com/minhquan250406), Lê Huỳnh Minh Thi, Trần Vĩnh Phát
+Tran Dinh Anh Tuan, [Nguyen Minh Quan](https://github.com/minhquan250406), Le Huynh Minh Thi, Tran Vinh Phat
